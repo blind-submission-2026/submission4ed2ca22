@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or the trained model weights, please cite this release."
+type: software
+title: "Cross-continental transportability of dynamic sepsis mortality prediction: EHR schema gaps and zero-target-data mitigation"
+version: "2.0.0"
+date-released: "2026-12-09"
+license: MIT
+repository-code: "https://github.com/blind-submission-2026/submission4ed2ca22"
+authors:
+  - family-names: "Dai"
+    given-names: "Zijian"
+    affiliation: "Department of Emergency Medicine, Shengjing Hospital of China Medical University, Shenyang, China"
+  - family-names: "Wang"
+    given-names: "Nana"
+    affiliation: "Department of Clinical Trial Unit, Shengjing Hospital of China Medical University, Shenyang, China"
+  - family-names: "Li"
+    given-names: "Tiegang"
+    affiliation: "Department of Emergency Medicine, Shengjing Hospital of China Medical University, Shenyang, China"

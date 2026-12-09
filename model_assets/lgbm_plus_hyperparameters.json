@@ -1,0 +1,12 @@
+{
+  "value": 0.8599354699104618,
+  "params": {
+    "num_leaves": 56,
+    "learning_rate": 0.01205951697282163,
+    "min_child_samples": 38,
+    "feature_fraction": 0.9890198491159758,
+    "bagging_fraction": 0.5789745551857257,
+    "lambda_l2": 0.001798946889672438
+  },
+  "n_complete": 72
+}

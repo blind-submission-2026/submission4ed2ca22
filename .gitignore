@@ -1,0 +1,12 @@
+.env
+data/
+results/
+logs/
+figures/
+__pycache__/
+*.pyc
+*.pt
+*.parquet
+*.npy
+*.journal
+.pytest_cache/

@@ -1,0 +1,84 @@
+cid,concept,eicu_n_patients
+3,ALT,29343
+4,AST,29658
+6,Albumin,30201
+7,Alkaline phosphatase,29031
+9,Ammonia,3445
+10,Amylase,2624
+11,Anion gap,30661
+14,Bands %,8313
+15,Base excess,24761
+16,Basophils %,26923
+21,Bicarbonate,38431
+24,Blood urea nitrogen,38883
+27,CK-MB,5733
+28,CK-MB index,2825
+32,Calcium total,38273
+34,Carboxyhemoglobin,7711
+38,Central venous pressure,10615
+40,Chloride,38751
+43,Creatine kinase,10278
+44,Creatinine,38880
+46,Diastolic BP,38990
+47,Digoxin,1009
+48,Direct bilirubin,7339
+50,Eosinophils %,28703
+53,Ferritin,2104
+54,FiO2,23369
+55,Fibrinogen,4849
+57,Folate,1284
+63,Glucose,39126
+64,HDL cholesterol,2945
+65,Haptoglobin,646
+66,Heart rate,38997
+67,Hematocrit,38923
+68,Hemoglobin,38776
+70,INR,25843
+77,Ionized calcium,10181
+78,Iron,2654
+80,LDH,2566
+82,Lactate,22711
+83,Lipase,6778
+84,Lymphocytes %,30366
+86,MCH,35887
+87,MCHC,38305
+88,MCV,38274
+89,Magnesium,29821
+91,Mean arterial pressure,38992
+93,Methemoglobin,7468
+96,Monocytes %,30028
+100,Neutrophils %,28087
+104,O2 flow,20347
+111,PEEP,8147
+115,PTT,19679
+116,PaCO2,25370
+117,PaO2,25679
+119,Peak inspiratory pressure,929
+120,Phenytoin,466
+121,Phosphate,21488
+123,Platelets,38676
+124,Potassium,38859
+130,RBC,38601
+131,RDW,36842
+133,Respiratory rate,36491
+138,SaO2,21704
+139,Serum osmolality,1694
+140,Sodium,38928
+141,SpO2,38698
+149,Systolic BP,38988
+152,Temperature,12766
+153,Thyroid Stimulating Hormone,7174
+155,"Thyroxine (T4), Free",2228
+157,Tidal volume,7533
+158,Total CO2,10332
+159,Total bilirubin,29175
+160,Total cholesterol,3101
+161,Total protein,29229
+162,Transferrin,591
+165,Triglycerides,5194
+167,Troponin T,2347
+169,Uric Acid,1240
+171,Vancomycin level,9541
+174,Vitamin B12,1812
+175,WBC,38828
+176,pH arterial,24976
